@@ -1,0 +1,6 @@
+local_archives/
+work/
+__pycache__/
+*.pyc
+*.log
+.DS_Store

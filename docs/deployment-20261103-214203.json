@@ -1,0 +1,247 @@
+[
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\pages\\Blender\\Viewpad.tml",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\pages\\Blender\\Viewpad.tml",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\pages\\Blender\\Viewpad.tml",
+    "BeforeSHA256": "DE20D944C395FB68C41CEC476634A8E52573AFE2CFE9B9255314AC5BE86EDBD4",
+    "AfterSHA256": "9B76E0AB8324E395C69BEBB0F6F39CF5C07C051FA6A411557EB0105B9590BFBE"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_view_in_ar_2x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_view_in_ar_2x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_view_in_ar_2x1.png",
+    "BeforeSHA256": "3F457BC4BE321D2015FF9B3780529388F5E863E4236BC4BF58737A76ACD7A255",
+    "AfterSHA256": "A16CE45A3468D542E7C2439123E3B1B2698B96B3AA9ED1AAAB4689C4AECE7D79"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_home_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_home_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_home_1x1.png",
+    "BeforeSHA256": "21D8F11409C8F20FA90F2F55937C962D0B068970B092EFCD305A99637256CA2B",
+    "AfterSHA256": "21D8F11409C8F20FA90F2F55937C962D0B068970B092EFCD305A99637256CA2B"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_desktop_windows_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_desktop_windows_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_desktop_windows_1x1.png",
+    "BeforeSHA256": "68C551719C7B41573686641064D0D3CE027D89CE7E539EA8B569EFE1E7CB3FF2",
+    "AfterSHA256": "68C551719C7B41573686641064D0D3CE027D89CE7E539EA8B569EFE1E7CB3FF2"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_filter_center_focus_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_filter_center_focus_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_filter_center_focus_1x1.png",
+    "BeforeSHA256": "290C33B7F740E12721D3D62D9426B4E58EF32D7B98128A094CB9E994ED7FAE9A",
+    "AfterSHA256": "290C33B7F740E12721D3D62D9426B4E58EF32D7B98128A094CB9E994ED7FAE9A"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_select_all_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_select_all_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_select_all_1x1.png",
+    "BeforeSHA256": "839321A4D2735FB00E525C2FB7E7827DB6C5D07C7993811341F1A2FC0B123083",
+    "AfterSHA256": "839321A4D2735FB00E525C2FB7E7827DB6C5D07C7993811341F1A2FC0B123083"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_layers_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_layers_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_layers_1x1.png",
+    "BeforeSHA256": "EC01B59B4AB0EE98C6CCF7F64623912635818BBA20F57EFCCA094F5549EE2256",
+    "AfterSHA256": "EC01B59B4AB0EE98C6CCF7F64623912635818BBA20F57EFCCA094F5549EE2256"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_camera_alt_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_camera_alt_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_camera_alt_1x1.png",
+    "BeforeSHA256": "57E0C2F26E5453DB49FFD0508E7A76498EEAE77B9B337EE81EC31140DC951CF0",
+    "AfterSHA256": "57E0C2F26E5453DB49FFD0508E7A76498EEAE77B9B337EE81EC31140DC951CF0"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_crop_square_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_crop_square_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_crop_square_1x1.png",
+    "BeforeSHA256": "85EA206B7C9F9CF951A5FA5483799B4F72FFB4C5E6755090457EB616745802F5",
+    "AfterSHA256": "85EA206B7C9F9CF951A5FA5483799B4F72FFB4C5E6755090457EB616745802F5"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_view_in_ar_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_view_in_ar_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_view_in_ar_1x1.png",
+    "BeforeSHA256": "A16CE45A3468D542E7C2439123E3B1B2698B96B3AA9ED1AAAB4689C4AECE7D79",
+    "AfterSHA256": "A16CE45A3468D542E7C2439123E3B1B2698B96B3AA9ED1AAAB4689C4AECE7D79"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_grid_on_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_grid_on_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_grid_on_1x1.png",
+    "BeforeSHA256": "C9DD49D89F8698576763517BD7E80EB45A32EE91535501690111803BDF46485F",
+    "AfterSHA256": "C9DD49D89F8698576763517BD7E80EB45A32EE91535501690111803BDF46485F"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_3d_rotation_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_3d_rotation_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_3d_rotation_1x1.png",
+    "BeforeSHA256": "0F08983CF7D3F4CEAC016F3C3583CE906BA3BCBAA7D68A192C8BBE53D741ADD0",
+    "AfterSHA256": "0F08983CF7D3F4CEAC016F3C3583CE906BA3BCBAA7D68A192C8BBE53D741ADD0"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_swap_horiz_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_swap_horiz_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_swap_horiz_1x1.png",
+    "BeforeSHA256": "BDDA48228C3DE90D7D15AEB720F0040AD906AD2236E26CB6CE32031C91B9B1E1",
+    "AfterSHA256": "BDDA48228C3DE90D7D15AEB720F0040AD906AD2236E26CB6CE32031C91B9B1E1"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_arrow_back_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_arrow_back_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_arrow_back_1x1.png",
+    "BeforeSHA256": "76BE57511FEA4E59815466613CDDA2FCFF01EF2B672B196CFE05C490322B8200",
+    "AfterSHA256": "76BE57511FEA4E59815466613CDDA2FCFF01EF2B672B196CFE05C490322B8200"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_arrow_forward_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_arrow_forward_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_arrow_forward_1x1.png",
+    "BeforeSHA256": "4E00DA3CC239A762D43724B0C2EF1B6F0C7C39DD964AAAC86BF987E15F1AF38D",
+    "AfterSHA256": "4E00DA3CC239A762D43724B0C2EF1B6F0C7C39DD964AAAC86BF987E15F1AF38D"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_arrow_upward_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_arrow_upward_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_arrow_upward_1x1.png",
+    "BeforeSHA256": "FC3E278210FBCE374718BA4269B141378F94FBDA25DA1AAEF960A5ABEC3AD0CC",
+    "AfterSHA256": "FC3E278210FBCE374718BA4269B141378F94FBDA25DA1AAEF960A5ABEC3AD0CC"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_arrow_downward_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_arrow_downward_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_arrow_downward_1x1.png",
+    "BeforeSHA256": "CD016FEA0C955696A942C5C5B65EBFC20C6CD4CC6FD74E73FCD9187EB7823BF8",
+    "AfterSHA256": "CD016FEA0C955696A942C5C5B65EBFC20C6CD4CC6FD74E73FCD9187EB7823BF8"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_zoom_in_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_zoom_in_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_zoom_in_1x1.png",
+    "BeforeSHA256": "4B3973E4DFB3935854E09CD5DDFA4E6C27EA1F587601B6F45B533B1F8A1D3C38",
+    "AfterSHA256": "4B3973E4DFB3935854E09CD5DDFA4E6C27EA1F587601B6F45B533B1F8A1D3C38"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_zoom_out_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_zoom_out_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_zoom_out_1x1.png",
+    "BeforeSHA256": "4A58E2842C0066F0CEB8F9ADE3E95D36BF515955244FA629538A90511E7A6EF3",
+    "AfterSHA256": "4A58E2842C0066F0CEB8F9ADE3E95D36BF515955244FA629538A90511E7A6EF3"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_tab_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_tab_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_tab_1x1.png",
+    "BeforeSHA256": "19FD31B2B1946F506A107F9F229CCEC9C797EC24FDF18CA6CB3380239D6CC64D",
+    "AfterSHA256": "19FD31B2B1946F506A107F9F229CCEC9C797EC24FDF18CA6CB3380239D6CC64D"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_open_with_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_open_with_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_open_with_1x1.png",
+    "BeforeSHA256": "8FC7445736A0558E4F46C8A5D98C2A271519488885C5154E988372B483378035",
+    "AfterSHA256": "8FC7445736A0558E4F46C8A5D98C2A271519488885C5154E988372B483378035"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_rotate_right_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_rotate_right_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_rotate_right_1x1.png",
+    "BeforeSHA256": "85E6FF6A1D5C1EC5A8A1136FE93CC5CC9CFE4442D6D81F6849321FBCDE9EA0DB",
+    "AfterSHA256": "85E6FF6A1D5C1EC5A8A1136FE93CC5CC9CFE4442D6D81F6849321FBCDE9EA0DB"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_search_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_search_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_search_1x1.png",
+    "BeforeSHA256": "F9308D2BD12DC22417AD2F1AB40802BB41E5A4DEB718380EA8FAB89AD2B171BE",
+    "AfterSHA256": "F9308D2BD12DC22417AD2F1AB40802BB41E5A4DEB718380EA8FAB89AD2B171BE"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_add_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_add_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_add_1x1.png",
+    "BeforeSHA256": "3A4ABECE048371356F99637DAEDCC97AB0B1B45E547981D46806FA132481CBAF",
+    "AfterSHA256": "3A4ABECE048371356F99637DAEDCC97AB0B1B45E547981D46806FA132481CBAF"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_undo_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_undo_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_undo_1x1.png",
+    "BeforeSHA256": "95B2FC87BFDBD168B24AB8CA608FF86694A5F70375546A7325BCBB44FE12DD20",
+    "AfterSHA256": "95B2FC87BFDBD168B24AB8CA608FF86694A5F70375546A7325BCBB44FE12DD20"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_redo_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_redo_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_redo_1x1.png",
+    "BeforeSHA256": "B045ACE9CBEA4D66C54B4AA011548611DDCBDD44305CB57A677DA729CAAAF7AA",
+    "AfterSHA256": "B045ACE9CBEA4D66C54B4AA011548611DDCBDD44305CB57A677DA729CAAAF7AA"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_content_copy_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_content_copy_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_content_copy_1x1.png",
+    "BeforeSHA256": "2D86331EC8294E122730ABE25BF9EB053325A89C5BC7FA917B43E556ED723A33",
+    "AfterSHA256": "2D86331EC8294E122730ABE25BF9EB053325A89C5BC7FA917B43E556ED723A33"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_hide_source_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_hide_source_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_hide_source_1x1.png",
+    "BeforeSHA256": "065E34D72E519D064D9CBC9A61221D224A96906E6FBA69126A432C0D2D3B6598",
+    "AfterSHA256": "065E34D72E519D064D9CBC9A61221D224A96906E6FBA69126A432C0D2D3B6598"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_visibility_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_visibility_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_visibility_1x1.png",
+    "BeforeSHA256": "D5B1D3FE28EFF28A7F61EDDC8020133783CE82850A1602854E0C95BF8BD925C9",
+    "AfterSHA256": "D5B1D3FE28EFF28A7F61EDDC8020133783CE82850A1602854E0C95BF8BD925C9"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_play_arrow_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_play_arrow_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_play_arrow_1x1.png",
+    "BeforeSHA256": "5D79BD89B68C08041150AA69EE3030A31330245F1A15ECFC0D1E033F8B8B3CF0",
+    "AfterSHA256": "5D79BD89B68C08041150AA69EE3030A31330245F1A15ECFC0D1E033F8B8B3CF0"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_text_fields_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_text_fields_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_text_fields_1x1.png",
+    "BeforeSHA256": "4EF10B43CF6789AF351BB8796970B976734FA3E6CF3B81CBCDC16BBFF795A9D7",
+    "AfterSHA256": "4EF10B43CF6789AF351BB8796970B976734FA3E6CF3B81CBCDC16BBFF795A9D7"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_menu_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_menu_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_menu_1x1.png",
+    "BeforeSHA256": "76901F6E3FDF9F88B995D562F2250CF3219318E79CC0D91B945ACD5CDB0663E4",
+    "AfterSHA256": "76901F6E3FDF9F88B995D562F2250CF3219318E79CC0D91B945ACD5CDB0663E4"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_build_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_build_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_build_1x1.png",
+    "BeforeSHA256": "8C78FB526B6E8650789A8E62EAB8D028CB7149A927B1EF7A11A537D59DFA3633",
+    "AfterSHA256": "8C78FB526B6E8650789A8E62EAB8D028CB7149A927B1EF7A11A537D59DFA3633"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_done_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_done_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_done_1x1.png",
+    "BeforeSHA256": "89E6FB78E2CD3E01768866608B62226A2E6F31C62691992A72447575368CA87D",
+    "AfterSHA256": "89E6FB78E2CD3E01768866608B62226A2E6F31C62691992A72447575368CA87D"
+  },
+  {
+    "Source": "C:\\Users\\range\\Desktop\\blender_touchportal\\assets\\icons\\monad_md_close_1x1.png",
+    "Target": "C:\\Users\\range\\AppData\\Roaming\\TouchPortal\\icons\\monad_md_close_1x1.png",
+    "Backup": "C:\\Users\\range\\Desktop\\blender_touchportal\\local_archives\\deployments\\20261103-214203\\icons\\monad_md_close_1x1.png",
+    "BeforeSHA256": "49507C29A61CBE1C4FEECD889845180742B6B21EFB023684596555DE7F90A872",
+    "AfterSHA256": "49507C29A61CBE1C4FEECD889845180742B6B21EFB023684596555DE7F90A872"
+  }
+]

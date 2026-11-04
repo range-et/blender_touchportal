@@ -1,0 +1,860 @@
+[
+  {
+    "title": "BLENDER\nVIEWPAD",
+    "hint": "",
+    "actions": []
+  },
+  {
+    "title": "HOME",
+    "hint": "",
+    "actions": [
+      {
+        "KEY_TYPE": "GOTO_PAGE_ACTION",
+        "kIEn": true,
+        "KEY_PAGE_NAME": "\\(main).tml"
+      }
+    ]
+  },
+  {
+    "title": "OPEN\nBLENDER",
+    "hint": "",
+    "actions": [
+      {
+        "KEY_TYPE": "START_APPLICATION_ACTION",
+        "KEY_PATH": "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+        "KEY_COMMANDLINE": "",
+        "kIEn": true,
+        "kWFE": false,
+        "kRT": 1,
+        "kBT": "/bin/bash",
+        "kOB": false
+      }
+    ]
+  },
+  {
+    "title": "FRAME\nSELECTED",
+    "hint": "Numpad decimal",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Decimal|110|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "FRAME\nALL",
+    "hint": "Home",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Home|36|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "LOCAL\nVIEW",
+    "hint": "Numpad /",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Divide|111|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CAMERA\nVIEW",
+    "hint": "Numpad 0",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-0|96|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "FRONT",
+    "hint": "Numpad 1",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-1|97|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "BACK",
+    "hint": "Ctrl + Numpad 1",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_8",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-1|97|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_8",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "RIGHT",
+    "hint": "Numpad 3",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-3|99|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "LEFT",
+    "hint": "Ctrl + Numpad 3",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_10",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-3|99|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_10",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TOP",
+    "hint": "Numpad 7",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-7|103|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "BOTTOM",
+    "hint": "Ctrl + Numpad 7",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_12",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-7|103|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_12",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ORTHO /\nPERSP",
+    "hint": "Numpad 5",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-5|101|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "OPPOSITE\nVIEW",
+    "hint": "Numpad 9",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-9|105|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ORBIT\nLEFT",
+    "hint": "Numpad 4",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-4|100|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ORBIT\nRIGHT",
+    "hint": "Numpad 6",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-6|102|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ORBIT\nUP",
+    "hint": "Numpad 8",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-8|104|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ORBIT\nDOWN",
+    "hint": "Numpad 2",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-2|98|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PAN\nLEFT",
+    "hint": "Ctrl + Numpad 4",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_19",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-4|100|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_19",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PAN\nRIGHT",
+    "hint": "Ctrl + Numpad 6",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_20",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-6|102|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_20",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PAN\nUP",
+    "hint": "Ctrl + Numpad 8",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_21",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-8|104|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_21",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PAN\nDOWN",
+    "hint": "Ctrl + Numpad 2",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_22",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "NumPad-2|98|4|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_22",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ZOOM\nIN",
+    "hint": "Numpad +",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Add|107|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ZOOM\nOUT",
+    "hint": "Numpad -",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Subtract|109|4|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EDIT /\nOBJECT",
+    "hint": "Tab",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Tab|9|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "MOVE",
+    "hint": "G",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "G|71|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ROTATE",
+    "hint": "R",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "R|82|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SCALE",
+    "hint": "S",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "S|83|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SEARCH",
+    "hint": "F3",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "F3|114|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ADD\nOBJECT",
+    "hint": "Shift+A",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_30",
+        "KEY_KEYCODES": [
+          "Shift|16|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "A|65|1|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_30",
+        "KEY_KEYCODES": [
+          "Shift|16|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "UNDO",
+    "hint": "Ctrl+Z",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_31",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Z|90|1|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_31",
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "REDO",
+    "hint": "Ctrl+Shift+Z",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Ctrl|17|2|0|0",
+          "Shift|16|2|0|0",
+          "Z|90|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "DUPLICATE",
+    "hint": "Shift+D",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_33",
+        "KEY_KEYCODES": [
+          "Shift|16|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "D|68|1|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_33",
+        "KEY_KEYCODES": [
+          "Shift|16|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SELECT\nALL",
+    "hint": "A",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "A|65|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "HIDE\nSELECTED",
+    "hint": "H",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "H|72|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "UNHIDE\nALL",
+    "hint": "Alt+H",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_36",
+        "KEY_KEYCODES": [
+          "Alt|18|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "H|72|1|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_36",
+        "KEY_KEYCODES": [
+          "Alt|18|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "WIREFRAME",
+    "hint": "Shift+Z",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_37",
+        "KEY_KEYCODES": [
+          "Shift|16|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Z|90|1|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_37",
+        "KEY_KEYCODES": [
+          "Shift|16|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "X-RAY",
+    "hint": "Alt+Z",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_HOLD_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_38",
+        "KEY_KEYCODES": [
+          "Alt|18|2|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Z|90|1|0|0"
+        ]
+      },
+      {
+        "KEY_TYPE": "KEY_HOLD_END_ACTION",
+        "kIEn": true,
+        "KEY_ID": "blender_modifier_38",
+        "KEY_KEYCODES": [
+          "Alt|18|2|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PLAY /\nPAUSE",
+    "hint": "Space",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Space|32|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PREVIOUS\nFRAME",
+    "hint": "Left arrow",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Left|37|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "NEXT\nFRAME",
+    "hint": "Right arrow",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Right|39|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "RENAME",
+    "hint": "F2",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "F2|113|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SIDEBAR",
+    "hint": "N",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "N|78|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TOOLBAR",
+    "hint": "T",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "T|84|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CONFIRM",
+    "hint": "Enter",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Enter|10|1|0|0"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CANCEL",
+    "hint": "Escape",
+    "actions": [
+      {
+        "KEY_TYPE": "KEY_PRESS_ACTION_V2",
+        "kIEn": true,
+        "KEY_DURATION": 70,
+        "KEY_KEYCODES": [
+          "Esc|27|1|0|0"
+        ]
+      }
+    ]
+  }
+]
