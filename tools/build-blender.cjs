@@ -1,5 +1,7 @@
 const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'..');
+const ui=JSON.parse(fs.readFileSync(path.join(root,'theme/monad-colors.json'),'utf8')).Default_Colors.General_UI_Colors;
+const C_TEXT=(parseInt(ui.Primary_Text.hex.replace('#',''),16)|0xff000000);
 const source=JSON.parse(fs.readFileSync(path.join(root,'config/page-template.json')));
 const page=structuredClone(source.page);Object.assign(page,{KEY_ID:'monad-blender-viewpad-20261103',KEY_TITLE:'Blender Viewpad',KEY_COLUMNS:8,KEY_ROWS:6,MAX:false,BTN_MARGIN:.5});
 page.BUTTONS=Array.from({length:15},()=>Array.from({length:15},()=>({})));
@@ -9,7 +11,7 @@ const num=n=>key('NumPad-'+n,96+n,4);
 const ctrl=key('Ctrl',17,2),shift=key('Shift',16,2),alt=key('Alt',18,2);
 function press(code,mod){const action={KEY_TYPE:'KEY_PRESS_ACTION_V2',kIEn:true,KEY_DURATION:70,KEY_KEYCODES:[code]};if(!mod)return[action];return[{KEY_TYPE:'KEY_HOLD_ACTION',kIEn:true,KEY_ID:'blender_modifier_'+serial,KEY_KEYCODES:[mod]},action,{KEY_TYPE:'KEY_HOLD_END_ACTION',kIEn:true,KEY_ID:'blender_modifier_'+serial,KEY_KEYCODES:[mod]}];}
 function button(x,y,title,icon,actions=[],cols=1,hint=''){
- const b=structuredClone(source.button);Object.assign(b,{id:'monad_blender_'+(++serial),T:title,COLS:cols,ROWS:1,A:actions,E:[],C:[],TC:-1117450,TS:22,monadIcon:icon});page.BUTTONS[y][x]=b;mappings.push({title,hint,actions});return b;
+ const b=structuredClone(source.button);Object.assign(b,{id:'monad_blender_'+(++serial),T:title,COLS:cols,ROWS:1,A:actions,E:[],C:[],TC:C_TEXT,TS:22,monadIcon:icon});page.BUTTONS[y][x]=b;mappings.push({title,hint,actions});return b;
 }
 function shortcut(x,y,title,icon,code,mod,hint){button(x,y,title,icon,press(code,mod),1,hint);}
 const k=(s)=>key(s.toUpperCase(),s.toUpperCase().charCodeAt(0));

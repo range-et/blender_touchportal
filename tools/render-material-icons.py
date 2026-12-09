@@ -11,10 +11,11 @@ manifest = Path(sys.argv[1]) if len(sys.argv)>1 else root/'assets/icons/manifest
 output = manifest.parent
 assets = root/'assets/material-icons'
 codes = dict(line.split() for line in (assets/'MaterialIcons-Regular.codepoints').read_text().splitlines())
+ui = json.loads((root/'theme/monad-colors.json').read_text(encoding='utf-8'))['Default_Colors']['General_UI_Colors']
 font = ImageFont.truetype(str(assets/'MaterialIcons-Regular.ttf'),72)
 for item in {x['file']:x for x in json.loads(manifest.read_text())}.values():
     if item.get('kind')=='background':
-        image=Image.new('RGBA',(1200,900),'#0F1113')
+        image=Image.new('RGBA',(1200,900),ui['Background']['hex'])
         draw=ImageDraw.Draw(image)
         # Native kFM=2 with BTN_MARGIN=1.5: calibrated gutter centre is
         # 1.25% in from the preview perimeter (not the raw cell edge).
@@ -29,7 +30,9 @@ for item in {x['file']:x for x in json.loads(manifest.read_text())}.values():
             mx,cw=10.5,1179/item['cols']
             my,ch=20,867/item['rows']
         for x,y,w,h in item['groups']:
-            draw.rectangle((round(mx+x*cw),round(my+y*ch),round(mx+(x+w)*cw),round(my+(y+h)*ch)),outline='#D7A12A',width=2)
+            x0,y0,x1,y1=round(mx+x*cw),round(my+y*ch),round(mx+(x+w)*cw),round(my+(y+h)*ch)
+            draw.rectangle((x0,y0,x1,y1),outline=ui['Border']['hex'],width=2)
+            draw.line((x0,y0,x1,y0),fill='#5C5A54',width=2)
         image.save(output/item['file'])
         continue
     if item['icon'] not in codes:
@@ -41,7 +44,7 @@ for item in {x['file']:x for x in json.loads(manifest.read_text())}.values():
     icon_font=ImageFont.truetype(str(assets/'MaterialIcons-Regular.ttf'),56)
     box=draw.textbbox((0,0),glyph,font=icon_font)
     role=item.get('role','default')
-    colour='#1E88C8' if role in ('primary','navigation') else '#B6BFCC' if role!='default' else '#2B9ED1'
+    colour=ui['Primary_Text']['hex'] if role in ('primary','navigation') else ui['Secondary_Text']['hex']
     draw.text(((256-(box[2]-box[0]))/2-box[0],(16 if item.get('page')=='Blender/Viewpad.tml' else 4)-box[1]),glyph,font=icon_font,fill=colour)
     # TP fits merged-button images into its unit image box before stretching.
     # Use the same unit canvas for every span to avoid compressed glyphs.

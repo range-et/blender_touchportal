@@ -1,9 +1,12 @@
 // Keep every cell/action in place. Borders live behind the existing dense grid.
+const fs=require('fs'),path=require('path');
+const bgHex=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../theme/monad-colors.json'),'utf8')).Default_Colors.General_UI_Colors.Background.hex;
+const BG_ARGB=(parseInt(bgHex.replace('#',''),16)|0xff000000);
 module.exports=function(pages,manifest){
  const f14=pages['DCS/F14 Radar & Navigation.tml'];
  const blender=pages['Blender/Viewpad.tml'];
  const style=(page,file,name,groups)=>{
-  page.MAX=true;page.kFM=2;page.BTN_MARGIN=1.5;page.BG=(parseInt('0F1113',16)|0xff000000);page.BGI=name;
+  page.MAX=true;page.kFM=2;page.BTN_MARGIN=1.5;page.BG=BG_ARGB;page.BGI=name;
   for(const b of page.BUTTONS.flat())if(b.id)b.monadRole=b.A?.some(a=>a.KEY_TYPE==='GOTO_PAGE_ACTION')?'navigation':b.A?.length?'secondary':b.E?.length?'readout':'caption';
   manifest.push({kind:'background',page:file,file:name,cols:page.KEY_COLUMNS,rows:page.KEY_ROWS,groups});
  };

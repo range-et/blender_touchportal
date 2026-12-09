@@ -3,7 +3,7 @@ $ErrorActionPreference='Stop'
 $repoRoot=Split-Path $PSScriptRoot -Parent
 $profileRoot=Join-Path $env:APPDATA 'TouchPortal'
 $files=@(@{Source='pages\Blender\Viewpad.tml';Target='pages\Blender\Viewpad.tml'})
-$icons=Get-Content -LiteralPath (Join-Path $repoRoot 'assets\icons\manifest.json') -Raw | ConvertFrom-Json | Select-Object -ExpandProperty file -Unique
+$icons=(Get-Content -LiteralPath (Join-Path $repoRoot 'assets\icons\manifest.json') -Raw | ConvertFrom-Json) | ForEach-Object { $_.file } | Select-Object -Unique
 foreach($name in $icons){$files += @{Source="assets\icons\$name";Target="icons\$name"}}
 if(-not $Apply){$files | ForEach-Object {[pscustomobject]$_};return}
 if(Get-Process TouchPortal -ErrorAction SilentlyContinue){throw 'Fully exit Touch Portal before deploying.'}
