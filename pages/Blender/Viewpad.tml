@@ -4655,7 +4655,7 @@
             "kIEn": true,
             "KEY_DURATION": 70,
             "KEY_KEYCODES": [
-              "Enter|10|1|0|0"
+              "Return|13|1|0|0"
             ]
           }
         ],
